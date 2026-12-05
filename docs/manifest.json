@@ -1,11 +1,11 @@
 {
-  "name": "Python \u904e\u3061\u3042\u308b\u3042\u308b",
-  "short_name": "src",
+  "name": "Python 過ちあるある",
+  "short_name": "過ちあるある",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#FF005F",
-  "description": "Build cross-platform apps in Python",
+  "description": "Pythonの勉強中にした間違いを1つずつ表示するアプリ",
   "orientation": "natural",
   "prefer_related_applications": false,
   "icons": [
