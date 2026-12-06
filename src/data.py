@@ -38,6 +38,9 @@ MISTAKES = [
      "決定木(DecisionTree)とランダムフォレスト(RandomForest)が混ざった、存在しない名前"),
 
     # ---- 学習と採点 ----
+    ("X_train, y_train, X_test, y_test = train_test_split(X, y)",
+     "X_train, X_test, y_train, y_test = train_test_split(X, y)",
+     "名前は自由でも順番は決まっている（X訓練、Xテスト、y訓練、yテスト）。入れ替えると fit で ValueError"),
     ("model.fit(X_train)", "model.fit(X_train, y_train)",
      "学習には問題(X)と答え(y)の両方が必要"),
     ("model.score(X_train)", "model.score(X_test, y_test)",
